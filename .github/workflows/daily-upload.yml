@@ -35,7 +35,7 @@ jobs:
 
       - name: Install ffmpeg
         run: |
-          sudo apt-get update -o Acquire::ForceIPv4=true && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -o Acquire::ForceIPv4=true --no-install-recommends ffmpeg fonts-dejavu-core
+          sudo apt-get update -o Acquire::ForceIPv4=true && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -o Acquire::ForceIPv4=true --no-install-recommends ffmpeg fonts-dejavu-core fonts-liberation fonts-freefont-ttf fonts-ubuntu
 
       - name: Install dependencies
         run: |
